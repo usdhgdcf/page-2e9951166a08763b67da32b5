@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "5b85f2e8c3dcc50d87ffb65d",
+  "owner": "usdhgdcf",
+  "repo": "page-2e9951166a08763b67da32b5",
+  "title": "猫咪火箭云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "2e9951166a08763b67da32b5",
+      "a": "猫咪火箭云",
+      "b": "机场官网线路发布页",
+      "entity": "猫咪火箭云",
+      "brand": "猫咪火箭云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "dfe433f53ac1ba6ad44016129d7775c09d03acc427ea61a04902d13095746e2e",
+      "content": {
+        "primary_entity": "猫咪火箭云",
+        "keyword1": "猫咪火箭云",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "在 Windows、macOS、Android、iOS 和路由器上，按设备类型挑选适配客户端，再导入订阅配置。",
+          "AI_CLIENTS_TITLE": "客户端与设备适配",
+          "AI_CLOSING_TEXT": "根据日常设备和流量需求选定套餐，完成订阅配置即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐即刻出发",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档套餐，月付价格分别为 ¥15、¥35 和 ¥85，按年付对应 ¥150/年、¥350/年与 ¥850/年。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备并含 IPLC 专线游戏加速优化；团队版每月 1000GB、支持 20 台设备并支持企业定制路由。选择套餐时先确认常用设备数量与每月流量消耗，再结合流媒体解锁与工单支持需求决定档位。",
+          "AI_FAQ_ANSWER_1": "基础版适合一两个人日常浏览和轻度看剧；旗舰版多了 IPLC 专线和流媒体全解锁，适合游戏玩家；团队版流量和设备上限高，适合多人或小型团队。",
+          "AI_FAQ_ANSWER_2": "按年付比月付更划算：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，相当于省下两个月费用。可以先月付体验，再决定是否转年付。",
+          "AI_FAQ_ANSWER_3": "打开客户端后找到订阅或配置管理入口，把获取到的订阅链接粘贴进去，保存后更新节点列表即可选择线路连接。不同客户端菜单位置略有差异。",
+          "AI_FAQ_ANSWER_4": "基础版支持 3 台，旗舰版 5 台，团队版 20 台。统计的是同时在线设备数，手机、电脑和路由器都计入其中，超出后新设备需要等旧设备断开。",
+          "AI_FAQ_ANSWER_5": "普通使用场景建议选择离当前地区较近的节点；如果玩游戏或对延迟敏感，可优先尝试旗舰版的 IPLC 专线节点，实际速度受本地网络影响。",
+          "AI_FAQ_INTRO": "订阅导入、套餐对比与设备限制。",
+          "AI_FAQ_QUESTION_1": "三个套餐怎么选？",
+          "AI_FAQ_QUESTION_2": "按年付划算吗？",
+          "AI_FAQ_QUESTION_3": "订阅怎么导入客户端？",
+          "AI_FAQ_QUESTION_4": "同时在线设备数怎么算？",
+          "AI_FAQ_QUESTION_5": "节点线路如何挑选？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从流量、设备与线路三个维度对比套餐，找到贴合日常使用习惯的一档。",
+          "AI_FEATURES_TITLE": "按需求挑选套餐",
+          "AI_FEATURE_TEXT_1": "基础版 100GB 适合单人轻度使用，旗舰版 300GB 覆盖主流看剧与游戏，团队版 1000GB 满足多人共享。",
+          "AI_FEATURE_TEXT_2": "从 3 台到 20 台，不同套餐对应不同同时在线设备上限，按家里或团队实际设备数选择。",
+          "AI_FEATURE_TEXT_3": "旗舰版与团队版提供 IPLC 专线或高带宽节点，对延迟敏感的游戏场景可以优先考虑。",
+          "AI_FEATURE_TITLE_1": "流量按需匹配",
+          "AI_FEATURE_TITLE_2": "设备数量明确",
+          "AI_FEATURE_TITLE_3": "线路分层选择",
+          "AI_GUIDE_INTRO": "先确定设备与流量需求，再比套餐，最后按客户端文档配置订阅。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "猫咪火箭云提供基础版、旗舰版与团队版三档方案，覆盖从个人轻量到团队共享的流量和设备需求，按年付另有优惠，适合日常浏览、流媒体和游戏加速。",
+          "AI_HERO_SUBTITLE": "选对套餐，顺畅连接",
+          "AI_HIGHLIGHT_1": "三档套餐灵活对比",
+          "AI_HIGHLIGHT_2": "按年付更省费用",
+          "AI_HIGHLIGHT_3": "支持多设备同时在线",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月，按年付分别为 ¥150/年、¥350/年与 ¥850/年。",
+          "AI_PLANS_TITLE": "对比套餐",
+          "AI_STEP_TEXT_1": "根据常用设备数量、每月流量消耗和是否需要流媒体解锁，在基础版、旗舰版与团队版中选定一档。",
+          "AI_STEP_TEXT_2": "确认所选套餐的同时在线设备上限、流量额度和节点线路类型，与自己的使用场景匹配。",
+          "AI_STEP_TEXT_3": "在对应设备的客户端导入订阅链接，更新节点后即可选择线路连接使用。",
+          "AI_STEP_TITLE_1": "评估需求",
+          "AI_STEP_TITLE_2": "核对适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "猫咪火箭云套餐对比"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "5q247u.cn",
+    "host": "5q247u.cn"
+  },
+  "file_hashes": {
+    "index.html": "da51f33325be076cf67182284172f02bb332ae3d166c94ab929864b8ba7939d4",
+    "sitemap.xml": "47d0c8a3797bfcae1fab85be9294be573ca0a72f175770dea61ec3f4126f74c7",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "c5ecbf2a37386b0d0884245d20d635f24188c5851428a808aa024eaf3f5f2ac7",
+    "robots.txt": "2fa828559c824c9114489c10e38bc013d68ada0ab44f0dd1b5d3a49d30245f69",
+    "552a3727d7f555b3511d13f2fd22b24c.txt": "80953b2b22d8dc0c81fd3b5b1467bfd27dc2e59afe72902ded62193c36dbdc0d"
+  },
+  "revision": "50de8fb3acb30c5fe807bf648dbf4f6d5f7f250dfe990ad5017cc44206b331e0"
+}
